@@ -21,7 +21,7 @@ It's built with Expo (React Native for web) and an Express/Node backend, and it'
 
 **A hub for Martha's Vineyard musicians.** The island's only music store recently closed, and local music is scattered across a dozen sites. I'm building one place for all of it:
 
-- **Island artists' music:** streaming, digital downloads, and physical orders (CDs and vinyl) for original music by Vineyard musicians.
+- **Island artists' music:** streaming, digital downloads, and physical orders for original music by Vineyard musicians.
 - **Concert listings:** one calendar of shows across the island that fans can browse.
 - **Music supply shop:** guitar strings, picks, drumsticks, drum heads, and other essentials, ordered online, so island players aren't stuck waiting on the ferry.
 
