@@ -17,14 +17,17 @@ I'm a musician and theologian living on Martha's Vineyard. I write and record go
 
 It's built with Expo (React Native for web) and an Express/Node backend, and it's hosted on Render. The design borrows from old DOS screens: a blocky pixel font, white text on black, with a light-mode toggle.
 
-## Upcoming projects
+## Live projects
 
-**A hub for Martha's Vineyard musicians.** The island's only music store recently closed, and local music is scattered across a dozen sites. I'm building one place for all of it:
+**[mv.wav](https://github.com/wms-msc/mvwav-site)**: a music hub for Martha's Vineyard, live at [mvwav508.com](https://mvwav508.com). The island's only music store recently closed and local music was scattered across a dozen sites, so this puts it in one place:
 
-- **Island artists' music:** streaming, digital downloads, and physical orders for original music by Vineyard musicians.
-- **Concert listings:** one calendar of shows across the island that fans can browse.
-- **Music supply shop:** guitar strings, picks, drumsticks, drum heads, and other essentials, ordered online, so island players aren't stuck waiting on the ferry.
+- **Island artist directory**, with artist sign-up and approval.
+- **Artist logins** with self-serve page editing, song uploads, and password reset.
+- **Island Shuffle Radio**: a continuous player of local artists' songs, with a per-artist tip button.
+- **Live shows list**, pulled from Bandsintown.
+- **Island Music 2.0**, a local gear shop: reserve and pay at pickup, or make an offer on used gear (sellers are emailed on offers). Sellers can sign up with photo upload and log in to the Green Room.
+- **Green Room**, a members area.
 
-It will build on what I've already made for my own site: the player, the show listings, and the store.
+It's plain HTML/JS on a Render static site, with a Node/Express and SQLite backend on Render. It builds on the player, show listings, and store I made for my own site.
 
 Thanks for stopping by.
