@@ -17,4 +17,14 @@ I'm a musician and theologian living on Martha's Vineyard. I write and record go
 
 It's built with Expo (React Native for web) and an Express/Node backend, and it's hosted on Render. The design borrows from old DOS screens: a blocky pixel font, white text on black, with a light-mode toggle.
 
+## Upcoming projects
+
+**A hub for Martha's Vineyard musicians.** The island's only music store recently closed, and local music is scattered across a dozen sites. I'm building one place for all of it:
+
+- **Island artists' music:** streaming, digital downloads, and physical orders (CDs and vinyl) for original music by Vineyard musicians.
+- **Concert listings:** one calendar of shows across the island that fans can browse.
+- **Music supply shop:** guitar strings, picks, drumsticks, drum heads, and other essentials, ordered online, so island players aren't stuck waiting on the ferry.
+
+It will build on what I've already made for my own site: the player, the show listings, and the store.
+
 Thanks for stopping by.
