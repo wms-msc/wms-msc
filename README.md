@@ -30,4 +30,8 @@ It's built with Expo (React Native for web) and an Express/Node backend, and it'
 
 It's plain HTML/JS on a Render static site, with a Node/Express and SQLite backend on Render. It builds on the player, show listings, and store I made for my own site.
 
+## Upcoming projects
+
+**Song Tree**: building the missing layer for music distribution that lets value flow automatically and transparently to both the rights holder and the people who help a song travel.
+
 Thanks for stopping by.
