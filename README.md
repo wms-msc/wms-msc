@@ -32,6 +32,7 @@ It's plain HTML/JS on a Render static site, with a Node/Express and SQLite backe
 
 ## Upcoming projects
 
-**Song Tree**: building the missing layer for music distribution that lets value flow automatically and transparently to both the rights holder and the people who help a song travel.
+**Song Tree**  
+Building the missing layer for music distribution that lets value flow automatically and transparently to both the rights holder and the people who help a song travel.
 
 Thanks for stopping by.
